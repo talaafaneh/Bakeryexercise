@@ -5,6 +5,7 @@ body{
     font-size: 1.2rem;
     line-height: 1.2;
     text-align: center;
+    /* this is a comment */
 }
 nav{
     background-color: #EBC3BE;
